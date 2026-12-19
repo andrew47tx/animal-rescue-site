@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -26,25 +25,48 @@
     <h1>Welcome to Twin Cities Animal Rescue</h1>
     <p>We help local dogs, cats, and small animals find safe homes. You can adopt, foster, or help out at our shelter.</p>
 
-    <section>
-      <h2>Pet Spotlight</h2>
-      <figure>
-        <img src="rescue-pet-spotlight_c.png" alt="Brown tabby cat looking at the camera">
-        <figcaption>Milo is a calm tabby cat looking for a quiet home.</figcaption>
-      </figure>
-    </section>
+    <section aria-label="Adoptable pets">
+      <h2>Adoptable Pets</h2>
 
-    <section>
-      <h2>Shelter Video</h2>
-      <video controls width="480">
-        <source src="video_1.mp4" type="video/mp4">
-        Your browser does not support video playback. A short clip from Twin Cities Animal Rescue says every animal deserves a loving home whether you adopt, foster, or volunteer.
-      </video>
+      <label for="species-filter">Filter by animal:</label>
+      <select id="species-filter">
+        <option value="all">All</option>
+        <option value="cat">Cats</option>
+        <option value="dog">Dogs</option>
+        <option value="small">Small animals</option>
+      </select>
+
+      <p id="favorites-summary">Saved pets: none yet</p>
+
+      <div class="pet-grid">
+        <article class="pet-card" data-species="cat">
+          <figure>
+            <img src="rescue-pet-spotlight_c.png" alt="Brown tabby cat looking at the camera">
+            <figcaption>Milo is a calm tabby cat looking for a quiet home.</figcaption>
+          </figure>
+          <h3>Milo</h3>
+          <p>Quiet tabby looking for a low-key home.</p>
+          <button type="button" data-pet-id="milo" aria-pressed="false">Save pet</button>
+        </article>
+
+        <article class="pet-card" data-species="dog">
+          <h3>Pip</h3>
+          <p>Energetic terrier mix who loves walks.</p>
+          <button type="button" data-pet-id="pip" aria-pressed="false">Save pet</button>
+        </article>
+
+        <article class="pet-card" data-species="small">
+          <h3>Clover</h3>
+          <p>Gentle rabbit good with older kids.</p>
+          <button type="button" data-pet-id="clover" aria-pressed="false">Save pet</button>
+        </article>
+      </div>
     </section>
   </main>
 
   <footer>
     <p>Twin Cities Animal Rescue</p>
   </footer>
+  <script src="app.js" defer></script>
 </body>
 </html>
