@@ -1,0 +1,257 @@
+:root {
+  --bg-cream: #fbf7f2;
+  --surface-sand: #efe6dc;
+  --ink-slate: #1f3a34;
+  --accent-rust: #b85d3b;
+  --text-dark: #1d2421;
+  --text-muted: #4b5752;
+  --border-soft: #d9cfc4;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header & Navigation */
+.site-header {
+  background-color: var(--ink-slate);
+  color: var(--bg-cream);
+  padding: 1rem;
+  border-bottom: 4px solid var(--accent-rust);
+}
+
+.header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.site-header img,
+.site-logo img,
+.logo img {
+  max-height: 64px;
+  width: auto;
+  max-width: 100%;
+  display: block;
+  border-radius: 6px;
+  background-color: var(--bg-cream);
+  padding: 4px;
+}
+
+.site-nav {
+  width: 100%;
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.site-nav a {
+  color: var(--bg-cream);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  padding: 0.25rem 0;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  color: var(--surface-sand);
+  text-decoration: underline;
+}
+
+/* Main Content Layout */
+main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+h1,
+h2,
+h3,
+legend {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  color: var(--ink-slate);
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  margin-bottom: 0.75rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+}
+
+/* Cards & Flexbox Grid */
+.card-grid,
+.pet-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.card,
+.pet-card {
+  background-color: var(--surface-sand);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.card img,
+.pet-card img,
+main img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.pet-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+/* Media / Video */
+video,
+iframe {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* Buttons & Forms */
+button,
+.btn,
+input[type="submit"] {
+  background-color: var(--accent-rust);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.65rem 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover,
+.btn:hover,
+input[type="submit"]:hover {
+  background-color: var(--ink-slate);
+}
+
+fieldset {
+  background-color: var(--surface-sand);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin: 0 0 1.5rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: var(--ink-slate);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: var(--text-dark);
+  font-family: inherit;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--ink-slate);
+  color: var(--bg-cream);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 3rem;
+}
+
+/* Desktop Breakpoint */
+@media (min-width: 768px) {
+  .site-header {
+    padding: 1rem 2rem;
+  }
+
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .site-nav {
+    width: auto;
+  }
+
+  .site-nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  main {
+    padding: 2rem 2rem 3.5rem;
+  }
+
+  .card-grid,
+  .pet-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .card,
+  .pet-card {
+    flex: 1 1 calc(50% - 0.65rem);
+  }
+}

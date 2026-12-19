@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <img src="rescue-logo_c.png" alt="Twin Cities Animal Rescue logo with a green animal outline">
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Adoption &amp; Care</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Contact and Volunteer Form</h1>
+    <p>Send a note if you want to ask about a pet, foster, or volunteer.</p>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Your Info</legend>
+
+        <label for="full-name">Full Name</label>
+        <input type="text" id="full-name" name="full-name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+      </fieldset>
+
+      <fieldset>
+        <legend>How You Want to Help</legend>
+
+        <label for="interest">Topic</label>
+        <select id="interest" name="interest" required>
+          <option value="">Choose one</option>
+          <option value="adopt">Adopt</option>
+          <option value="foster">Foster</option>
+          <option value="volunteer">Volunteer</option>
+        </select>
+
+        <label for="notes">Message</label>
+        <textarea id="notes" name="notes" rows="4" required></textarea>
+      </fieldset>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Twin Cities Animal Rescue</p>
+  </footer>
+</body>
+</html>
